@@ -1,1 +1,1 @@
-export type { App as NyxisApp } from "../../Elysia/src/app";
+export type { App as NyxisApp } from "../../Elysia/src/app"

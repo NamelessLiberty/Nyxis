@@ -6,6 +6,8 @@ services:
       dockerfile: Dockerfile
     env_file:
       - .env.nyxis
+    volumes:
+      - ./nyxis.json:/app/nyxis.json
     ports:
       - "10009:10009"
       - "11009:11009"
