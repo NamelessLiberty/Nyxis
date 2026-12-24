@@ -1,0 +1,9 @@
+{
+  "nyxis": {
+    "settings": {
+      "title": "Postavke aplikacije Nyxis",
+      "description": "Konfigurirajte postavke za Nyxis.",
+      "empty": "Još nisu konfigurirane postavke specifične za Nyxis."
+    }
+  }
+}

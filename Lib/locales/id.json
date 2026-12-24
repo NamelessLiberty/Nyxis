@@ -1,0 +1,9 @@
+{
+  "nyxis": {
+    "settings": {
+      "title": "Pengaturan Nyxis",
+      "description": "Konfigurasikan preferensi untuk Nyxis.",
+      "empty": "Belum ada pengaturan khusus Nyxis yang dikonfigurasi."
+    }
+  }
+}

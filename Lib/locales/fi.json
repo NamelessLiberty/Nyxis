@@ -1,0 +1,9 @@
+{
+  "nyxis": {
+    "settings": {
+      "title": "Sovelluksen Nyxis asetukset",
+      "description": "Määritä sovelluksen Nyxis asetukset.",
+      "empty": "Sovellukselle Nyxis ei ole vielä määritetty omia asetuksia."
+    }
+  }
+}

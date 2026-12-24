@@ -1,0 +1,9 @@
+{
+  "nyxis": {
+    "settings": {
+      "title": "Cài đặt Nyxis",
+      "description": "Cấu hình tùy chọn cho Nyxis.",
+      "empty": "Chưa cấu hình cài đặt riêng cho Nyxis."
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "nyxis": {
+    "settings": {
+      "title": "Nyxis Settings",
+      "description": "Configure preferences for Nyxis.",
+      "empty": "No Nyxis-specific settings configured yet."
+    }
+  }
+}

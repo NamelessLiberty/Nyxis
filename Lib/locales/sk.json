@@ -1,0 +1,9 @@
+{
+  "nyxis": {
+    "settings": {
+      "title": "Nastavenia Nyxis",
+      "description": "Nakonfigurujte predvoľby pre Nyxis.",
+      "empty": "Zatiaľ nie sú nakonfigurované žiadne špecifické nastavenia pre Nyxis."
+    }
+  }
+}

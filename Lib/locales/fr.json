@@ -1,0 +1,9 @@
+{
+  "nyxis": {
+    "settings": {
+      "title": "Paramètres de Nyxis",
+      "description": "Configurer les préférences pour Nyxis.",
+      "empty": "Aucun paramètre spécifique à Nyxis n'est encore configuré."
+    }
+  }
+}

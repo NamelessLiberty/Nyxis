@@ -1,0 +1,9 @@
+{
+  "nyxis": {
+    "settings": {
+      "title": "Nyxis 设置",
+      "description": "配置 Nyxis 个偏好设置。",
+      "empty": "还呒没配置 Nyxis 专属设置。"
+    }
+  }
+}

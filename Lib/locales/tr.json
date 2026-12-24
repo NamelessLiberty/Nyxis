@@ -1,0 +1,9 @@
+{
+  "nyxis": {
+    "settings": {
+      "title": "Nyxis Ayarları",
+      "description": "Nyxis için tercihleri yapılandırın.",
+      "empty": "Henüz Nyxis uygulamasına özgü ayar yapılandırılmadı."
+    }
+  }
+}

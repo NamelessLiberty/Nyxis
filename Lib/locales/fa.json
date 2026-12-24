@@ -1,0 +1,9 @@
+{
+  "nyxis": {
+    "settings": {
+      "title": "تنظیمات Nyxis",
+      "description": "تنظیم ترجیحات برای Nyxis.",
+      "empty": "هنوز تنظیمات اختصاصی برای Nyxis پیکربندی نشده است."
+    }
+  }
+}

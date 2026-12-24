@@ -1,0 +1,9 @@
+{
+  "nyxis": {
+    "settings": {
+      "title": "Nyxis 설정",
+      "description": "Nyxis의 환경설정을 구성합니다.",
+      "empty": "아직 구성된 Nyxis 전용 설정이 없습니다."
+    }
+  }
+}
