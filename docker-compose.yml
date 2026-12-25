@@ -7,8 +7,9 @@ services:
     env_file:
       - .env.nyxis
     volumes:
-      - ./nyxis.json:/app/nyxis.json
+      - ./nyxis.json:/app/nyxis.json:ro
     ports:
-      - "10009:10009"
-      - "11009:11009"
+      # Bound to loopback; use a reverse proxy on the host or shared network for external access.
+      - "127.0.0.1:10009:10009"
+      - "127.0.0.1:11009:11009"
     restart: unless-stopped
