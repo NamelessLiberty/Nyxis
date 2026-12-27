@@ -5,7 +5,7 @@ services:
       context: .
       dockerfile: Dockerfile
     env_file:
-      - .env.nyxis
+      - Elysia/.env
     volumes:
       - ./nyxis.json:/app/nyxis.json:ro
     ports:
