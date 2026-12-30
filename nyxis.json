@@ -3,7 +3,7 @@
   "name": "Nyxis",
   "shortName": "Nyxs",
   "version": "0.1.0",
-  "description": "Self hosted Finance stuff",
+  "description": "Finance Universe",
   "gradient": "linear-gradient(135deg, #D6FFE8 0%, #4FE39A 25%, #14A06B 55%, #0B5A45 85%, #052B25 100%)",
   "infisical": {
     "env": "dev",
