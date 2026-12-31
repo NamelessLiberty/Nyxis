@@ -1,6 +1,6 @@
 services:
   nyxis:
-    container_name: nyxis
+    container_name: ${COMPOSE_CONTAINER_PREFIX:-}nyxis
     build:
       context: .
       dockerfile: Dockerfile
